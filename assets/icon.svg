@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>Playhead</title>
+  <defs>
+    <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b2f36"/>
+      <stop offset="1" stop-color="#0c0d10"/>
+    </linearGradient>
+    <linearGradient id="blaze" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff8a1f"/>
+      <stop offset="1" stop-color="#f0330c"/>
+    </linearGradient>
+    <clipPath id="eye">
+      <path d="M62 262 L168 232 L452 196 L406 320 L322 400 L194 400 L114 340 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Armour plate: chamfered block with a blaze rim -->
+  <path d="M104 8 H408 L504 104 V408 L408 504 H104 L8 408 V104 Z" fill="url(#blaze)"/>
+  <path d="M114 32 H398 L480 114 V398 L398 480 H114 L32 398 V114 Z" fill="url(#plate)"/>
+
+  <!-- Rivets -->
+  <g fill="#8d95a3" stroke="#050506" stroke-width="5">
+    <circle cx="118" cy="76" r="13"/>
+    <circle cx="394" cy="76" r="13"/>
+    <circle cx="118" cy="436" r="13"/>
+    <circle cx="394" cy="436" r="13"/>
+  </g>
+
+  <g transform="translate(0 4)">
+  <!-- Eye -->
+  <path d="M62 262 L168 232 L452 196 L406 320 L322 400 L194 400 L114 340 Z" fill="#f6f2e9"/>
+  <g clip-path="url(#eye)">
+    <circle cx="262" cy="310" r="100" fill="url(#blaze)" stroke="#0a0a0c" stroke-width="14"/>
+    <!-- The pupil is a play button -->
+    <path d="M228 258 L330 314 L228 370 Z" fill="#0a0a0c" stroke="#0a0a0c" stroke-width="14" stroke-linejoin="round"/>
+    <circle cx="204" cy="278" r="14" fill="#ffffff"/>
+  </g>
+  <path d="M62 262 L168 232 L452 196 L406 320 L322 400 L194 400 L114 340 Z" fill="none" stroke="#050506" stroke-width="16" stroke-linejoin="miter"/>
+
+  <!-- Heavy brow, split by a scar -->
+  <g fill="url(#blaze)" stroke="#050506" stroke-width="12" stroke-linejoin="miter">
+    <path d="M52 188 L326 160 L297 224 L66 252 Z"/>
+    <path d="M358 156 L466 108 L458 178 L329 218 Z"/>
+  </g>
+  </g>
+</svg>
